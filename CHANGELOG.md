@@ -199,6 +199,7 @@ This file contains the changelog for the Deeploy project. The changelog is divid
 - `--enable-3x3` of `deeployRunner_tiled_siracusa_w_neureka.py`, which was never passed on (3x3 mode is the default)
 - `--num-clusters` and `--cores` of `deeployRunner_softhier.py` and the `num_clusters` CMake argument of the SoftHier tests, which no CMake file reads; SoftHier takes its core and cluster counts from the SDK's `flex_cluster_arch.h`
 - The Cortex-M platform: `deeploy.targets.cortexm`, `TargetLibraries/CMSIS` with the CMSIS-NN submodule, `cmake/cmsis`, the QEMU-ARM test app, its tests, runner and CI. It lives on in [deeploy-cortexm](https://github.com/pulp-platform/deeploy-cortexm). The internal tests run on Generic, MemPool and Siracusa, and `deeployStateEqualityTest.py` defaults to Generic.
+- The toolchain's ARM parts, which only Cortex-M used: LLVM's ARM target, compiler-rt and picolibc for ARM, and `qemu-system-arm` in the Deeploy image.
 
 ## Release v0.2.1 (2026-02-05) [#158](https://github.com/pulp-platform/Deeploy/pull/158)
 
